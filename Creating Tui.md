@@ -1,5 +1,3 @@
-# Creating Tui
-
 # Creating TuiInstance
 
 ```ts
